@@ -13,7 +13,17 @@
                 <h1 style="font-size: 28px;" >Zé Luis</h1>
             </article>
             <article class="elementos_menu">
-                <ul>
+            <svg class="_menu_telefone" xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="50" height="50" viewBox="0 0 50 50">
+                <path
+                    d="M 5 8 A 2.0002 2.0002 0 1 0 5 12 L 45 12 A 2.0002 2.0002 0 1 0 45 8 L 5 8 z M 5 23 A 2.0002 2.0002 0 1 0 5 27 L 45 27 A 2.0002 2.0002 0 1 0 45 23 L 5 23 z M 5 38 A 2.0002 2.0002 0 1 0 5 42 L 45 42 A 2.0002 2.0002 0 1 0 45 38 L 5 38 z">
+                </path>
+            </svg>
+            <svg class="_menu_telefone_close" xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="48" height="48" viewBox="0 0 48 48">
+                <path
+                    d="M 38.982422 6.9707031 A 2.0002 2.0002 0 0 0 37.585938 7.5859375 L 24 21.171875 L 10.414062 7.5859375 A 2.0002 2.0002 0 0 0 8.9785156 6.9804688 A 2.0002 2.0002 0 0 0 7.5859375 10.414062 L 21.171875 24 L 7.5859375 37.585938 A 2.0002 2.0002 0 1 0 10.414062 40.414062 L 24 26.828125 L 37.585938 40.414062 A 2.0002 2.0002 0 1 0 40.414062 37.585938 L 26.828125 24 L 40.414062 10.414062 A 2.0002 2.0002 0 0 0 38.982422 6.9707031 z">
+                </path>
+            </svg>
+                <ul class="_menu_ul">
                     <li><a href="#">Home</a></li>
                     <li><a href="#galeria">Galeria</a></li>
                     <li><a href="#servicos">Serviços</a></li>
@@ -31,63 +41,78 @@
      </main>
      <section class="pagina2" id="galeria">
         <section class="galeria">
-             <article class="Titulo"><h1>Minha Galeria</h1></article>
+             <article class="Titulo Tit"><h1>Minha Galeria</h1></article>
 
-            <div class="caixaGeral">
+            <div class="caixaGeral gh">
          
                     <div class="Fig1"> 
-                        <figure class="G-img G-img1 gh">
-                            <img src="./img/barbeirp.jpg" alt="" style="width: 100%; height: 100%;"  >
+                        <figure class="G-img G-img1 ">
+                            <img src="./img/barber/barber13.jpg" alt="" class="trocarImg" style="width: 100%; height: 100%;"  >
                         </figure>
                         
                        <figure class="G-img G-img1">
-                         <img src="./img/barbeirp.jpg" alt=""  style="width: 100%; height: 100%;">
+                         <img src="./img/barber/barber13.jpg" alt="" class="trocarImg" style="width: 100%; height: 100%;">
                        </figure>
                     </div>
                    <div class="Fig2"> 
                         <figure class="G-img  G-img2">
-                            <img src="./img/barbeirp.jpg" alt="" style="width: 100%; height: 300%;" >
+                            <img src="./img/barber/barber13.jpg" alt="" class="trocarImg" style="width: 100%; height: 300%;" >
                         </figure>
                         
                        <figure class="G-img G-img21">
-                         <img src="./img/barbeirp.jpg" alt="" style="width: 100%; height: 100%;" >
+                         <img src="./img/barber/barber13.jpg" alt="" class="trocarImg" style="width: 100%; height: 100%;" >
                        </figure>
                     </div>
                 
                    <div class="Fig3"> 
                         <figure class="G-img  G-img3">
-                            <img src="./img/barbeirp.jpg" alt="" style="width: 100%; height: 100%;"  >
+                            <img src="./img/barber/barber13.jpg" alt="" class="trocarImg" style="width: 100%; height: 100%;"  >
                         </figure>
                         
                        <figure class="G-img G-img31">
-                         <img src="./img/barbeirp.jpg" alt="" style="width: 100%; height: 100%;" >
+                         <img src="./img/barber/barber14.jpg" alt="" class="trocarImg" style="width: 100%; height: 100%;" >
                        </figure>
                     </div>
 
                 
             </div>
+            <section class="depoimentos">
+                <section class="caixaDP">
+              <h3>Depoimentos</h3>
+            
+                <section class="carta_depoimento">
+                    <p id="texto-depoimento"></p>
+                    <h4 id="autor-depoimento"></h4>
+                </section>
+            
+                <div class="controles">
+                    <button onclick="anterior()">◀</button>
+                    <button onclick="proximo()">▶</button>
+                </div>
+                </section>
+            </section>
         </section>
      </section>
      <section class="pagina3" id="servicos">
          <section class="Titulo"><h1>Serviços</h1></section>
          <sectio class="servicos">
-                    <section class="grid">
+                    <section class="grid ">
                           
-                        <section class="caixaM" >
+                        <section class="caixaM AniCaixa " >
                             <div  class="divServicos">
                             <figure>
-                                <img src="./img/square-image.webp" alt="" style=" width: 100%;">
+                                <img src="./img/barber/barber18.png" alt="" style=" width: 100%;">
                             </figure>
                                 <article>
-                                    <h3>Barba</h3>
+                                    <h3>Corte</h3>
                                 </article>
                             
                         </div>
                      </section>
-                        <section class="caixaB" >
+                        <section class="caixaB AniCaixa" >
                             <div class="divServicos2">
-                                <figure>
-                                    <img src="./img/teste24.jpg" alt=""  style=" width: 100%;">
+                                <figure style="overflow: hidden; display: flex; justify-content: center;align-items: center; border-radius: 5px;">
+                                    <img src="./img/barber/barber16.png" alt=""  style=" width: 100%;">
                                 </figure>
                                     <article>
                                         <h3>Pintura</h3>
@@ -95,10 +120,10 @@
                                 
                             </div>
                         </section>
-                        <section class="caixaM" >
+                        <section class="caixaM AniCaixa" >
                             <div  class="divServicos2">
                                 <figure>
-                                    <img src="./img/teste24.jpg" alt=""  style=" width: 100%;">
+                                    <img src="./img/barber19.png" alt=""  style=" width: 100%;">
                                 </figure>
                                     <article>
                                         <h3>Corte</h3>
@@ -106,7 +131,7 @@
                                 
                             </div>
                         </section>
-                        <section class="caixaB" >
+                        <section class="caixaB AniCaixa" >
                          <div  class="divServicos">
                             <figure>
                                    <img src="./img/square-image.webp" alt="" style="width: 100%;" >
@@ -133,6 +158,7 @@
 
         </section>
         <section class="Mostrar">
+              <h1 class="txt_vis">Contacto-nos</h1>
             <section class="fase1">
                   <section class="infor">
                     <section class="frente">
@@ -163,7 +189,7 @@
                   </section>
             </section>
             <section class="fase2">
-<iframe 
+<iframe class="maps"
   src="https://www.google.com/maps?q=R. Jorge Pereira 2, 2810-436 Almada, Portugal&output=embed"
   width="90%" 
   height="400"
@@ -172,5 +198,7 @@
             </section>
         </section>
      </section>
+     
+      <script src="script.js"></script>
 </body>
 </html>
