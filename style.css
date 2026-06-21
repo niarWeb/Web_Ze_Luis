@@ -486,9 +486,9 @@ input, textarea {
     width: 100vw;
     height: 52vh;}
 
-
-
-
+ .enviarMensagem button{
+    height: 12%;
+ }
 }
 
 /* Telefones grandes (tipo iPhone Plus, Android grandes)
