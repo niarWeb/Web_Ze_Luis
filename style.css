@@ -1,0 +1,322 @@
+*{
+   padding: 0;
+   margin: 0;
+}
+@font-face {
+  font-family: "GlacialIndifference";
+  src: url("fonts/glacial-indifference.regular.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
+body{
+    overflow-x: hidden;
+    font-family: "GlacialIndifference";
+}
+header{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items:center ;
+    width: 100vw;
+    height: 14vh;
+}
+.menu{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: 90%;
+}
+.logo{
+    display: flex;
+   justify-content: center;
+    align-items: center;
+}
+.elementos_menu{
+    width: 50%;
+}
+ul{
+   display: flex;
+   flex-direction: row;
+   justify-content: space-around;
+   width: 100%;
+   list-style: none;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+main{
+     width: 100vw;
+     height: 86vh;
+    background-image: url('./img/fundo1.webp');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+        }
+.principal{
+    width: 100%;
+    height:100%;
+    
+} 
+
+
+.img{
+    width:100% ;
+   
+}
+/* SEGUNDA PAGINA*/
+.pagina2{
+    width: 100vw;
+    height: 100vh;
+}
+.galeria{
+    width: 100%;
+    height: 100%;
+    background-color: rgb(255, 255, 255);
+    justify-content: space-between;
+    align-items: center;
+
+    
+}
+.Titulo{
+     width: 100%;
+    height: 15%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24.8px;
+    
+}
+.caixaGeral{
+    width: 60%;
+    height: 75%;
+    display: flex;
+   gap: 5px;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items:center;
+    margin-bottom: 2%;
+   
+    
+
+}
+.tf{
+    width: 33%;
+}
+.Fig1,.Fig2,.Fig3{
+    width: 100%;
+    height: 100%;
+    gap: 5px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: aliceblue;
+
+}
+
+.G-img1{
+    width: 100%;
+    height:50%;
+}
+.G-img{
+    
+    overflow: hidden;
+    background-color: aqua;
+    border-radius: 5px;
+}
+.G-img2{
+    width: 100%;
+    height:30%;
+}
+.G-img21{
+    width: 100%;
+    height:70%;
+}
+.G-img3{
+    width: 100%;
+    height:70%;
+}
+.G-img31{
+    width: 100%;
+    height:30%;
+}
+
+
+/*Estilos comuns*/
+.galeria,.Fig1,.Fig2,.Fig3{
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+ 
+}
+
+/*pagina 3*/
+.pagina3{
+     width: 100vw;
+    height: 100vh;
+    background: radial-gradient(circle at 50% 50%,#ffffff, #efeded );
+    
+}
+
+
+.grid{
+    display: grid;
+    gap: 10px;
+    grid-template-columns: 1fr 1fr;
+}
+.servicos{
+    width: 100%;
+    height: 85%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* Definição da animação */
+@keyframes entrada-suave {
+  from {
+    opacity: 0;
+    transform: translateX(-500px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Aplicando ao elemento */
+.gh {
+    z-index: 9999;
+  animation: entrada-suave 1s ease-out forwards;
+}
+.caixaM,.caixaB{
+    height: 100%;
+    width: 100%;
+}
+.divServicos, .divServicos2{
+    display: flex;
+    flex-direction: column;
+   align-items: center;
+
+}
+.divServicos, .divServicos2{
+   
+    background-color: rgb(118, 104, 104);
+    border-radius: 15px;  
+}
+.divServicos{
+    width: 40%;
+    padding:  20px;
+}
+.divServicos2{
+    width: 20%;
+    height: 40%;
+    padding:  20px;
+}
+.caixaM{
+    display: flex;
+    justify-content:end;
+}
+.caixaB{
+    display: flex;
+align-items: end;
+
+}
+
+/*pagina4*/
+.pagina4{
+      width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: row;
+    
+
+}
+.enviar, .Mostrar{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.enviarMensagem{
+    width: 90%;
+    height: 90%;
+    background-color: rgb(27, 27, 23);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-direction: column;
+    border-radius: 10px;
+    color: white;
+}
+.enviarMensagem  input,.enviarMensagem button{
+    height: 10%;
+    width: 80%;
+    border-radius: 15px;
+}
+textarea{
+    border-radius: 15px;
+    height: 20%;
+    width: 80%;
+}
+input, textarea {
+    padding-left: 7px;
+}
+
+.enviarMensagem button{
+    width: 81.3%;
+}
+
+.Mostrar{
+    display: flex;
+    flex-direction: column;
+}
+.fase1,.fase2{
+    width: 100%;
+    height: 50%;
+}
+.fase1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.infor{
+    display: grid;
+    gap: 30px;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+   
+}
+.padrao{
+    width: 50%;
+    display: flex;
+     flex-direction: column;
+    justify-items: center;
+}
+.frente{
+    display: flex;
+    align-items: end;
+   
+}
+.infor section figure img{
+    width: 20%;
+}
+.infor section figure {
+    display: flex;
+    justify-content: center;
+}
+.infor section {
+    display: flex;
+    align-items: center;
+    justify-content: end;
+}
+
+.fase2{
+    display: flex;
+    justify-content: center;
+    overflow: hidden;
+}
